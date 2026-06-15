@@ -1,0 +1,31 @@
+# Claude AI Assistant files
+.claude/
+
+# PlatformIO
+.pio/
+.pio/build/
+.pio/libdeps/
+
+# IDE
+.vscode/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Windows metadata
+**/desktop.ini
+
+# Documentation (not code)
+docs/
+
+# Build outputs and binaries
+*.bin
+*.exe
+*.elf
+*.map
+
+# Firmware files (if generated)
+firmware.bin
+bootloader.bin
+partition-table.bin
